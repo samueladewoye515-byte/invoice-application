@@ -1,0 +1,1 @@
+export default { content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"], darkMode: "class", theme: { extend: { colors: { primary: "#7C5DFA", danger: "#EC5757", warning: "#FF8F00", light: { bg: "#F8F8FB", card: "#FFFFFF", text: "#0C0E16", subtle: "#888EB0" }, dark: { bg: "#141625", card: "#1E2139", text: "#FFFFFF", subtle: "#DFE3FA" } } } }, plugins: [] }; 
